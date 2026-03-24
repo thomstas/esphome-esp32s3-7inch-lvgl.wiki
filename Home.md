@@ -1,1 +1,2 @@
 Welcome to the official technical documentation of the ESP32-S3 7-inch Smart Home Dashboard. Use the sidebar to navigate through hardware mods and software setup.
+<img src="https://github.com/thomstas/esphome-esp32s3-7inch-lvgl/blob/main/images/sat_img.jpg?raw=true" width="800">
