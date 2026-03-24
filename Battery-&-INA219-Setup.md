@@ -1,4 +1,7 @@
 2. Battery Monitoring with INA219
+
+<img src="https://github.com/thomstas/esphome-esp32s3-7inch-lvgl/blob/main/images/battery.jpg?raw=true" width="600">
+
 To turn this dashboard into a reliable UPS-backed device, we use a 1S Li-Po/Li-Ion battery combined with an INA219 monitoring module.
 
 Connection Diagram:
