@@ -6,7 +6,7 @@ For the dashboard to display live data and control your home, you must establish
 ## 1. Enabling the Native API
 The dashboard communicates via the ESPHome Native API, which is much faster and more reliable than MQTT. Ensure your main `LCDML.yaml` includes:
 
-```yaml
+
 api:
   password: "your_password" # Optional but recommended
 After flashing, Home Assistant should automatically discover the new device. Go to Settings > Devices & Services to add it.
