@@ -33,7 +33,7 @@ id(lbl_menu_power).set_text(
 3. Add a Toggle Button
 On the Settings page, add a button or a select box that increments the current_language variable and then calls:
 
-YAML
+
 - script.execute: load_translations
 🎨 UI & Icon Customization
 Material Design Icons (MDI)
