@@ -1,4 +1,3 @@
-# 🌍 Language & UI Customization
 
 This project features a sophisticated multi-language engine that allows users to switch between languages (e.g., English and Polish) instantly without restarting the ESP32.
 
