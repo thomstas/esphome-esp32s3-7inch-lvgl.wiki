@@ -1,4 +1,3 @@
-🖼️ Creating Custom Base Maps
 The weather radar script overlays real-time data onto a static background image. For the radar to be accurate, your base map must perfectly match the geographic coordinates of the downloaded tiles.
 
 1. Map Specifications
