@@ -7,7 +7,7 @@ The system relies on a central translation file: `packages/languages.yaml`.
 2. **Translation Script:** A centralized script called `load_translations` updates every single label on the dashboard using a C++ lambda function.
 
 ### Example Logic:
-```cpp
+
 // If current_language is 0, use "ENERGY", if 1, use "ZASILANIE"
 id(lbl_menu_power).set_text(id(current_language) == 0 ? "ENERGY" : "ZASILANIE");
 ➕ Adding a New Language (e.g., German or Spanish)
