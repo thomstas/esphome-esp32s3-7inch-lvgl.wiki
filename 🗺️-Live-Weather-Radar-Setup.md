@@ -1,4 +1,4 @@
-# 🗺️ Live Weather Radar Setup
+
 
 This project features a real-time weather radar that displays cloud cover, precipitation, and lightning strikes directly on the 7-inch screen. The images are processed by a script running on your Home Assistant instance.
 
