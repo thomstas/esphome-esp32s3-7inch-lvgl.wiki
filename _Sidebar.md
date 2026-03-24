@@ -1,14 +1,19 @@
-### 📖 Documentation
+### 🚀 Introduction
 * [[Home]]
 
 ### 🛠️ Hardware Setup
 * [[Hardware Modifications]]
 * [[Battery & INA219 Setup]]
 
-### 🗺️ Weather Radar
+### 🌐 Software Configuration
+* [[Home Assistant Integration]]
+* [[Language & UI Customization]]
+* [[Troubleshooting Guide]]
+
+### 🗺️ Weather Radar System
 * [[Weather Radar Setup]]
 * [[Creating Base Maps]]
 
-### 🌍 Software & UI
-* [[Home Assistant Integration]]
-* [[Language Customization]]
+### 📂 Reference
+* [[List of Entities]]
+* [[Future Features]]
