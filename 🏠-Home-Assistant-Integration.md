@@ -1,3 +1,4 @@
+Markdown
 # 🏠 Home Assistant Integration
 
 For the dashboard to display live data and control your home, you must establish a two-way communication between ESPHome and Home Assistant.
