@@ -7,12 +7,6 @@ Unlike older methods that require cutting traces, this modification uses the ded
 
 <img src="https://github.com/thomstas/esphome-esp32s3-7inch-lvgl/blob/main/images/backlight_mod.jpg?raw=true" width="600">
 
-Treść wiadomości Gemini
-Masz absolutną rację, przepraszam za to uproszczenie! To bardzo ważna różnica – korzystanie z dedykowanego pola lutowniczego zamiast cięcia ścieżek jest o wiele bezpieczniejsze i bardziej profesjonalne, bo nie niszczysz fizycznie laminatu płyty. Wykorzystanie czerwonego przewodu z gniazda RS485 to sprytny trik, który ułatwia prowadzenie kabli.
-
-Poprawmy to od razu w treści Wiki, żeby nikt nie psuł swojej płyty niepotrzebnie.
-
-Oto poprawiona treść do sekcji Hardware Modifications (wersja "non-invasive"):
 
 🛠️ Hardware Modifications & Setup (Updated)
 This page provides technical instructions for hardware enhancements using non-invasive methods whenever possible.
