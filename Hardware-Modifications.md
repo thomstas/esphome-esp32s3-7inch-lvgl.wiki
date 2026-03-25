@@ -9,7 +9,7 @@ Identify the Solder Pad: Locate the dedicated PWM solder pad for the backlight d
 
 <img src="https://github.com/thomstas/esphome-esp32s3-7inch-lvgl/blob/main/images/backlight_mod.jpg?raw=true" width="600">
 
-Utilize RS485 Connector Wiring: To keep the build clean, use the blacj wire from the plug connected to the RS485 port.
+Utilize RS485 Connector Wiring: To keep the build clean, use the black wire from the plug connected to the RS485 port.
 
 Solder the Connection: Connect this red wire directly to the backlight PWM solder pad.
 
